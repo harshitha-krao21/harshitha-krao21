@@ -152,24 +152,17 @@ Browse my projects by technology. Click the arrow beside each category to explor
 
 ## ✦ Certifications & Professional Learning
 
-**Certification preparation and ongoing learning**
+<p align="left">
+  <img src="assets/databricks-data-engineer-associate.png"
+       alt="Databricks Certified Data Engineer Associate"
+       width="130"/>
+</p>
 
-- Snowflake SnowPro Core — Preparation.
-- Azure Data Engineering — Hands-on learning.
-- Databricks and Delta Lake — Hands-on projects.
-- dbt and modern data transformation — Hands-on learning.
+**Databricks Certified Data Engineer Associate**
 
-*Only completed certifications will be listed here as earned credentials.*
+Issued by Databricks
 
----
 
-## ✦ What I'm Currently Exploring
-
-- Modern Lakehouse architectures.
-- Advanced PySpark and Spark optimization.
-- Azure cloud data engineering.
-- Snowflake and dbt best practices.
-- AI, RAG, and data-driven applications.
 
 ---
 
@@ -178,8 +171,8 @@ Browse my projects by technology. Click the arrow beside each category to explor
 I'm always interested in connecting with people working in data engineering, analytics, cloud technologies, and AI.
 
 - **GitHub:** [@harshitha-krao21](https://github.com/harshitha-krao21)
-- **LinkedIn:** Add your LinkedIn profile URL here.
-- **Email:** Add your professional email address here.
+- **LinkedIn:**
+- **Email:** harshiraok@gmail.com
 
 ---
 
