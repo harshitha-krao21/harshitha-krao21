@@ -250,4 +250,3 @@ I'm always interested in connecting with people working in data engineering, ana
 
 ---
 
-\<p align="center">   \<i>Building, learning, and transforming data into meaningful solutions.\</i> \</p>
