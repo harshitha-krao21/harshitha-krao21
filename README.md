@@ -23,19 +23,19 @@ My interests include building reliable ETL/ELT pipelines, designing modern data 
 
 ## ✦ Technical Toolkit
 
-| Category | Technologies |
-|---|---|
-| Cloud | Microsoft Azure |
-| Data Engineering | Azure Data Factory, ADLS Gen2, Databricks |
-| Big Data | Apache Spark, PySpark, Delta Lake |
-| Data Warehousing | Snowflake, Azure Synapse Analytics |
-| Databases | SQL Server, Azure SQL |
-| BI & Reporting | Power BI, DAX, Power Query, SSRS |
-| Programming | SQL, Python, Pandas |
-| Data Transformation | dbt, ETL, ELT |
-| Integration & Streaming | Apache Kafka |
-| DevOps | Git, GitHub, GitHub Actions |
-| Automation | Power Apps, Power Automate |
+| Category                | Technologies                              |
+| ----------------------- | ----------------------------------------- |
+| Cloud                   | Microsoft Azure                           |
+| Data Engineering        | Azure Data Factory, ADLS Gen2, Databricks |
+| Big Data                | Apache Spark, PySpark, Delta Lake         |
+| Data Warehousing        | Snowflake, Azure Synapse Analytics        |
+| Databases               | SQL Server, Azure SQL                     |
+| BI & Reporting          | Power BI, DAX, Power Query, SSRS          |
+| Programming             | SQL, Python, Pandas                       |
+| Data Transformation     | dbt, ETL, ELT                             |
+| Integration & Streaming | Apache Kafka                              |
+| DevOps                  | Git, GitHub, GitHub Actions               |
+| Automation              | Power Apps, Power Automate                |
 
 ---
 
@@ -43,8 +43,8 @@ My interests include building reliable ETL/ELT pipelines, designing modern data 
 
 A collection of hands-on projects across cloud data engineering, analytics, data warehousing, and automation.
 
-<details>
-<summary><b>01 · Azure & Cloud Data Engineering</b> — Healthcare, ETL & Cloud Pipelines</summary>
+\<details>
+\<summary>\<b>01 · Azure & Cloud Data Engineering\</b> — Healthcare, ETL & Cloud Pipelines\</summary>
 
 ### 01. Healthcare Readmissions Analytics Platform
 
@@ -73,10 +73,10 @@ A collection of hands-on projects across cloud data engineering, analytics, data
 - Developed Copy Data activities to ingest source data into ADLS Gen2.
 - Configured Integration Runtime and troubleshooting for Parquet processing.
 
-</details>
+\</details>
 
-<details>
-<summary><b>02 · Databricks & PySpark</b> — Big Data Processing & Lakehouse</summary>
+\<details>
+\<summary>\<b>02 · Databricks & PySpark\</b> — Big Data Processing & Lakehouse\</summary>
 
 ### 04. Healthcare Medallion Architecture
 
@@ -95,10 +95,10 @@ A collection of hands-on projects across cloud data engineering, analytics, data
 - Explored joins, aggregations, window functions, and deduplication.
 - Implemented transformation patterns for analytical datasets.
 
-</details>
+\</details>
 
-<details>
-<summary><b>03 · Snowflake & dbt</b> — Data Warehousing & Transformations</summary>
+\<details>
+\<summary>\<b>03 · Snowflake & dbt\</b> — Data Warehousing & Transformations\</summary>
 
 ### 06. Real-Time Rail & Weather Data Pipeline
 
@@ -126,10 +126,10 @@ A collection of hands-on projects across cloud data engineering, analytics, data
 - Worked with model dependencies and dbt build execution.
 - Explored testing and structured SQL transformations.
 
-</details>
+\</details>
 
-<details>
-<summary><b>04 · Power BI & Business Intelligence</b> — Dashboards & Analytics</summary>
+\<details>
+\<summary>\<b>04 · Power BI & Business Intelligence\</b> — Dashboards & Analytics\</summary>
 
 ### 09. Healthcare Readmissions Dashboard
 
@@ -147,7 +147,107 @@ A collection of hands-on projects across cloud data engineering, analytics, data
 - Worked with data transformation and reporting.
 - Integrated Power Apps with Power BI for operational workflows.
 
-</details>
+\</details>
 
-<details>
-<summary><b>05
+\<details>
+\<summary>\<b>05 · SQL & Database Engineering\</b> — SQL Development\</summary>
+
+### 11. Advanced SQL Analytics
+
+**Technologies:** SQL Server, T-SQL.
+
+- Practiced complex joins, CTEs, aggregations, and window functions.
+- Developed analytical queries.
+- Explored stored procedures and database optimization.
+
+### 12. Dimensional Data Modeling
+
+**Technologies:** SQL Server, Azure Synapse, Snowflake.
+
+- Designed fact and dimension structures.
+- Worked with star schema concepts.
+- Explored incremental loading and Slowly Changing Dimensions.
+
+\</details>
+
+\<details>
+\<summary>\<b>06 · Python & Data Analytics\</b> — Data Processing\</summary>
+
+### 13. Python Data Analysis
+
+**Technologies:** Python, Pandas, NumPy.
+
+- Data cleaning and preprocessing.
+- Exploratory data analysis.
+- Data transformation and analysis.
+
+\</details>
+
+\<details>
+\<summary>\<b>07 · Machine Learning & AI\</b> — Predictive Analytics\</summary>
+
+### 14. Patient Risk Stratification
+
+**Technologies:** Python, PySpark, XGBoost, Random Forest.
+
+- Worked on healthcare analytics and patient risk stratification.
+- Explored predictive modeling approaches.
+- Applied machine learning concepts to healthcare datasets.
+
+### 15. RAG & LLM Learning Projects
+
+**Technologies:** Python, LLMs, RAG concepts.
+
+- Exploring retrieval-augmented generation.
+- Learning tokenization, embeddings, and retrieval workflows.
+
+\</details>
+
+\<details>
+\<summary>\<b>08 · Power Platform & Automation\</b> — Low-Code Solutions\</summary>
+
+### 16. Power Apps & Power BI Integration
+
+**Technologies:** Power Apps, Power BI, Power Automate.
+
+- Explored integrating applications with reporting solutions.
+- Worked on operational workflow and automation concepts.
+
+\</details>
+
+---
+
+## ✦ Certifications & Professional Learning
+
+**Certification preparation and ongoing learning**
+
+- Snowflake SnowPro Core — Preparation.
+- Azure Data Engineering — Hands-on learning.
+- Databricks and Delta Lake — Hands-on projects.
+- dbt and modern data transformation — Hands-on learning.
+
+*Only completed certifications will be listed here as earned credentials.*
+
+---
+
+## ✦ What I'm Currently Exploring
+
+- Modern Lakehouse architectures.
+- Advanced PySpark and Spark optimization.
+- Azure cloud data engineering.
+- Snowflake and dbt best practices.
+- AI, RAG, and data-driven applications.
+
+---
+
+## ✦ Let's Connect
+
+I'm always interested in connecting with people working in data engineering, analytics, cloud technologies, and AI.
+
+- **GitHub:** [@harshitha-krao21](https://github.com/harshitha-krao21)
+- **LinkedIn:** Add your LinkedIn profile URL here.
+- **Email:** Add your professional email address here.
+
+---
+
+\<p align="center">   \<i>Building, learning, and transforming data into meaningful solutions.\</i> \</p>
