@@ -119,7 +119,7 @@ Browse my projects by technology. Select a category to view its projects, descri
 
 | Project | What I explored | Technology stack |
 |---|---|---|
-| [Synapse RealTime](https://github.com/harshitha-krao21/Synapse_RealTime) | Real-time analytics and SQL processing concepts. | Azure Synapse · SQL |
+| [Synapse RealTime]([https://github.com/harshitha-krao21/Synapse_RealTime](https://github.com/harshitha-krao21/tdp_Synapse_RealTime)) | Real-time analytics and SQL processing concepts. | Azure Synapse · SQL |
 | [Synapse](https://github.com/harshitha-krao21/Synapse) | Serverless SQL and analytical data warehousing. | Azure Synapse · SQL |
 
 </details>
