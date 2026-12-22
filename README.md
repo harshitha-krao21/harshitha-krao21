@@ -41,93 +41,112 @@ My interests include building reliable ETL/ELT pipelines, designing modern data 
 
 # ✦ Project Library
 
-Browse my projects by technology. Explore cloud data engineering, ETL development, data warehousing, big data processing, and business intelligence.
+Browse my projects by technology. Select a category to view its projects, descriptions, and technology stack.
 
-\<details>
-\<summary>🔷 \<b>Azure & Cloud Data Engineering\</b> · 3 projects\</summary>
+<details>
+<summary>🔷 <b>Azure & Cloud Data Engineering</b> · 3 projects</summary>
 
-1. [Healthcare Readmissions Analytics Platform](https://github.com/harshitha-krao21/Healthcare-Readmissions-Analytics-Platform)
-2. [Trendytech Azure Project](https://github.com/harshitha-krao21/Trendytech-Azure-Project)
-3. [Databricks End-to-End Data Engineering Project](https://github.com/harshitha-krao21/Databricks-End-to-End-Data-Engineering-project)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [Healthcare Readmissions Analytics Platform](https://github.com/harshitha-krao21/Healthcare-Readmissions-Analytics-Platform) | End-to-end healthcare data platform, Medallion Architecture and readmission analytics. | Azure · ADF · ADLS · Databricks · Synapse · Power BI |
+| [Trendytech Azure Project](https://github.com/harshitha-krao21/Trendytech-Azure-Project) | Azure data engineering learning and pipeline development. | Azure · Data Engineering |
+| [Databricks End-to-End Data Engineering Project](https://github.com/harshitha-krao21/Databricks-End-to-End-Data-Engineering-project) | End-to-end data engineering and lakehouse workflows. | Azure · Databricks · PySpark |
 
-\</details>
+</details>
 
-\<details> \<summary>❄️ \<b>Snowflake\</b> · 1 project\</summary>
+<details>
+<summary>❄️ <b>Snowflake</b> · 1 project</summary>
 
-1. [Snowflake Swiggy Project](https://github.com/harshitha-krao21/Snowflake_Swiggy_Project)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [Snowflake Swiggy Project](https://github.com/harshitha-krao21/Snowflake_Swiggy_Project) | Food delivery analytics, SQL queries and business metrics. | Snowflake · SQL |
 
-\</details>
+</details>
 
-\<details>
-\<summary>⚙️ \<b>SSIS & ETL Development\</b> · 6 projects\</summary>
+<details>
+<summary>⚙️ <b>SSIS & ETL Development</b> · 6 projects</summary>
 
-1. [SSIS CDC, Checksum & Timestamp](https://github.com/harshitha-krao21/SSIS_CDC_Checksum_Timestamp)
-2. [SSIS Package & Project Deployment Configuration](https://github.com/harshitha-krao21/SSIS_Package_and_Project_Deployment_Configuration)
-3. [SSIS Error Handling & Logging](https://github.com/harshitha-krao21/SSIS_Error_Handling_Logging)
-4. [SSIS Control Flow Containers](https://github.com/harshitha-krao21/SSIS_ControlFlow_Containers)
-5. [SSIS Transformations](https://github.com/harshitha-krao21/SSIS_Transformations)
-6. [SSIS Overview](https://github.com/harshitha-krao21/SSIS_Overview)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [SSIS CDC Checksum Timestamp](https://github.com/harshitha-krao21/SSIS_CDC_Checksum_Timestamp) | CDC, checksum comparisons and incremental loading. | SSIS · SQL Server |
+| [SSIS Package and Project Deployment Configuration](https://github.com/harshitha-krao21/SSIS_Package_and_Project_Deployment_Configuration) | Package deployment and environment configurations. | SSIS · SQL Server |
+| [SSIS Error Handling Logging](https://github.com/harshitha-krao21/SSIS_Error_Handling_Logging) | Error handling, logging and execution monitoring. | SSIS · SQL Server |
+| [SSIS ControlFlow Containers](https://github.com/harshitha-krao21/SSIS_ControlFlow_Containers) | Control flow, containers and workflow orchestration. | SSIS |
+| [SSIS Transformations](https://github.com/harshitha-krao21/SSIS_Transformations) | Data transformations and ETL workflows. | SSIS · SQL Server |
+| [SSIS Overview](https://github.com/harshitha-krao21/SSIS_Overview) | SSIS fundamentals and package development. | SSIS · SQL Server |
 
-\</details>
+</details>
 
-\<details>
-\<summary>🧱 \<b>Databricks\</b> · 7 projects\</summary>
+<details>
+<summary>🧱 <b>Databricks</b> · 7 projects</summary>
 
-1. [Databricks Asset Bundles](https://github.com/harshitha-krao21/Databricks_Asset_Bundles)
-2. [Databricks Lakeflow Jobs](https://github.com/harshitha-krao21/Databricks_Lakeflow_Jobs)
-3. [Databricks SQL Warehouse](https://github.com/harshitha-krao21/Databricks_SQL_Warehouse)
-4. [Databricks Delta Lake](https://github.com/harshitha-krao21/Databricks_DeltaLake)
-5. [Databricks Declarative Pipelines](https://github.com/harshitha-krao21/Databricks_Declarative_Pipelines)
-6. [Databricks Unity Catalog](https://github.com/harshitha-krao21/Databricks_UnityCatalog)
-7. [Databricks Masterclass](https://github.com/harshitha-krao21/Databricks_Masterclass)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [Databricks Asset Bundles](https://github.com/harshitha-krao21/Databricks_Asset_Bundles) | Asset Bundles and deployment configuration. | Databricks · YAML |
+| [Databricks Lakeflow Jobs](https://github.com/harshitha-krao21/Databricks_Lakeflow_Jobs) | Job scheduling and workflow orchestration. | Databricks · Lakeflow |
+| [Databricks SQL Warehouse](https://github.com/harshitha-krao21/Databricks_SQL_Warehouse) | SQL Warehouses and analytical workloads. | Databricks SQL |
+| [Databricks Delta Lake](https://github.com/harshitha-krao21/Databricks_DeltaLake) | Delta tables, MERGE and transaction concepts. | Databricks · Delta Lake |
+| [Databricks Declarative Pipelines](https://github.com/harshitha-krao21/Databricks_Declarative_Pipelines) | Declarative data pipelines and transformations. | Databricks · Spark |
+| [Databricks Unity Catalog](https://github.com/harshitha-krao21/Databricks_UnityCatalog) | Catalogs, schemas, governance and access control. | Databricks · Unity Catalog |
+| [Databricks Masterclass](https://github.com/harshitha-krao21/Databricks_Masterclass) | Databricks concepts and hands-on exercises. | Databricks · PySpark · SQL |
 
-\</details>
+</details>
 
-\<details>
-\<summary>📊 \<b>Power BI & DAX\</b> · 4 projects\</summary>
+<details>
+<summary>📊 <b>Power BI & DAX</b> · 4 projects</summary>
 
-1. [Power BI Healthcare Project Report](https://github.com/harshitha-krao21/PowerBI_Healthcare_Project_Report)
-2. [Power BI Bank Loan Report](https://github.com/harshitha-krao21/PowerBI_Bank_Loan_Report)
-3. [Power BI Hospital Emergency Room](https://github.com/harshitha-krao21/PowerBI_Hospital_Emergency_Room)
-4. [Power BI Spotify](https://github.com/harshitha-krao21/PowerBI_Spotify)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [Power BI Healthcare Project Report](https://github.com/harshitha-krao21/PowerBI_Healthcare_Project_Report) | Healthcare KPIs and reporting dashboards. | Power BI · DAX |
+| [Power BI Bank Loan Report](https://github.com/harshitha-krao21/PowerBI_Bank_Loan_Report) | Loan performance and financial analytics. | Power BI · DAX |
+| [Power BI Hospital Emergency Room](https://github.com/harshitha-krao21/PowerBI_Hospital_Emergency_Room) | Emergency room metrics and hospital operations. | Power BI · DAX |
+| [Power BI Spotify](https://github.com/harshitha-krao21/PowerBI_Spotify) | Music analytics and interactive visualizations. | Power BI · DAX |
 
-\</details>
+</details>
 
-\<details>
-\<summary>⚡ \<b>PySpark & Apache Spark\</b> · 2 projects\</summary>
+<details>
+<summary>⚡ <b>PySpark</b> · 2 projects</summary>
 
-1. [PySpark Real-Time](https://github.com/harshitha-krao21/Pyspark_RealTime)
-2. [PySpark](https://github.com/harshitha-krao21/Pyspark)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [PySpark RealTime](https://github.com/harshitha-krao21/Pyspark_RealTime) | Real-time processing concepts and Spark workflows. | PySpark · Apache Spark |
+| [PySpark](https://github.com/harshitha-krao21/Pyspark) | DataFrames, transformations, joins and aggregations. | Python · PySpark |
 
-\</details>
+</details>
 
-\<details> \<summary>🔹 \<b>Azure Synapse Analytics\</b> · 2 projects\</summary>
+<details>
+<summary>🔹 <b>Azure Synapse</b> · 2 projects</summary>
 
-1. [Synapse Real-Time](https://github.com/harshitha-krao21/Synapse_RealTime)
-2. [Synapse](https://github.com/harshitha-krao21/Synapse)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [Synapse RealTime](https://github.com/harshitha-krao21/Synapse_RealTime) | Real-time analytics and SQL processing concepts. | Azure Synapse · SQL |
+| [Synapse](https://github.com/harshitha-krao21/Synapse) | Serverless SQL and analytical data warehousing. | Azure Synapse · SQL |
 
-\</details>
+</details>
 
-\<details>
-\<summary>💻 \<b>SQL Development\</b> · 1 project\</summary>
+<details>
+<summary>💻 <b>SQL</b> · 1 project</summary>
 
-1. [SQL](https://github.com/harshitha-krao21/SQL)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [SQL](https://github.com/harshitha-krao21/SQL) | SQL queries, joins, CTEs, window functions and aggregations. | SQL · T-SQL · SQL Server |
 
-\</details>
+</details>
 
-\<details>
-\<summary>🏗️ \<b>Data Warehousing\</b> · 1 project\</summary>
+<details>
+<summary>🏗️ <b>Data Warehousing</b> · 1 project</summary>
 
-1. [Data Warehousing](https://github.com/harshitha-krao21/Data-Warehousing)
+| Project | What I explored | Technology stack |
+|---|---|---|
+| [Data Warehousing](https://github.com/harshitha-krao21/Data-Warehousing) | Dimensional modeling, fact and dimension tables and star schemas. | SQL · Data Warehousing |
 
-\</details>
+</details>
 
 ---
 
-\<p align="center">
-&#x20; \<i>27 projects · 9 technology collections · Always learning and building.\</i>
-\</p>
-
+<p align="center">
+<i>27 projects · 9 technology collections · Always learning and building.</i>
+</p>
 
 ---
 
