@@ -148,23 +148,6 @@ Browse my projects by technology. Click the arrow beside each category to explor
 <p align="center">
 <i>27 projects · 9 technology collections · Always learning and building.</i>
 </p>
----
-
-## ✦ Certifications & Professional Learning
-
-<p align="left">
-  <img src="assets/databricks-data-engineer-associate.png"
-       alt="Databricks Certified Data Engineer Associate"
-       width="130"/>
-</p>
-
-**Databricks Certified Data Engineer Associate**
-
-Issued by Databricks
-
-
-
----
 
 ## ✦ Let's Connect
 
