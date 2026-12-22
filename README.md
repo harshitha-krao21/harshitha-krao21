@@ -41,179 +41,93 @@ My interests include building reliable ETL/ELT pipelines, designing modern data 
 
 # ✦ Project Library
 
-A collection of hands-on projects across cloud data engineering, analytics, data warehousing, and automation.
+Browse my projects by technology. Explore cloud data engineering, ETL development, data warehousing, big data processing, and business intelligence.
 
 \<details>
-\<summary>\<b>01 · Azure & Cloud Data Engineering\</b> — Healthcare, ETL & Cloud Pipelines\</summary>
+\<summary>🔷 \<b>Azure & Cloud Data Engineering\</b> · 3 projects\</summary>
 
-### 01. Healthcare Readmissions Analytics Platform
+1. [Healthcare Readmissions Analytics Platform](https://github.com/harshitha-krao21/Healthcare-Readmissions-Analytics-Platform)
+2. [Trendytech Azure Project](https://github.com/harshitha-krao21/Trendytech-Azure-Project)
+3. [Databricks End-to-End Data Engineering Project](https://github.com/harshitha-krao21/Databricks-End-to-End-Data-Engineering-project)
 
-**Technologies:** Azure Data Factory, ADLS Gen2, Azure Databricks, PySpark, Delta Lake, Unity Catalog, Synapse Serverless SQL, Power BI.
+\</details>
 
-- Built a healthcare data platform using Bronze, Silver, and Gold layers.
-- Developed PySpark transformations and data-quality validation rules.
-- Created fact, dimension, and aggregate datasets.
-- Exposed Gold Delta tables through Synapse Serverless SQL views.
-- Connected curated data to Power BI for 30-day readmission analytics.
+\<details> \<summary>❄️ \<b>Snowflake\</b> · 1 project\</summary>
 
-### 02. Healthcare Primary Care Data Mart
-
-**Technologies:** Azure Synapse, SQL Server, ADF, ADLS Gen2, Databricks, Power BI.
-
-- Designed a dimensional data model for healthcare reporting.
-- Worked with fact and dimension tables.
-- Explored incremental ingestion and data reconciliation patterns.
-- Developed reporting datasets for patient encounters and operational analytics.
-
-### 03. Azure Data Factory ETL Pipeline
-
-**Technologies:** ADF, SQL Server, ADLS Gen2, Self-hosted Integration Runtime.
-
-- Configured connectivity between on-premises SQL Server and Azure.
-- Developed Copy Data activities to ingest source data into ADLS Gen2.
-- Configured Integration Runtime and troubleshooting for Parquet processing.
+1. [Snowflake Swiggy Project](https://github.com/harshitha-krao21/Snowflake_Swiggy_Project)
 
 \</details>
 
 \<details>
-\<summary>\<b>02 · Databricks & PySpark\</b> — Big Data Processing & Lakehouse\</summary>
+\<summary>⚙️ \<b>SSIS & ETL Development\</b> · 6 projects\</summary>
 
-### 04. Healthcare Medallion Architecture
-
-**Technologies:** Databricks, PySpark, Delta Lake, Unity Catalog.
-
-- Implemented Bronze-to-Silver and Silver-to-Gold processing.
-- Applied data cleansing, deduplication, and validation.
-- Created analytical fact and dimension tables.
-- Used Delta Lake for reliable data storage.
-
-### 05. Large-Scale Data Transformation
-
-**Technologies:** PySpark, SQL, Python.
-
-- Worked with distributed data processing.
-- Explored joins, aggregations, window functions, and deduplication.
-- Implemented transformation patterns for analytical datasets.
+1. [SSIS CDC, Checksum & Timestamp](https://github.com/harshitha-krao21/SSIS_CDC_Checksum_Timestamp)
+2. [SSIS Package & Project Deployment Configuration](https://github.com/harshitha-krao21/SSIS_Package_and_Project_Deployment_Configuration)
+3. [SSIS Error Handling & Logging](https://github.com/harshitha-krao21/SSIS_Error_Handling_Logging)
+4. [SSIS Control Flow Containers](https://github.com/harshitha-krao21/SSIS_ControlFlow_Containers)
+5. [SSIS Transformations](https://github.com/harshitha-krao21/SSIS_Transformations)
+6. [SSIS Overview](https://github.com/harshitha-krao21/SSIS_Overview)
 
 \</details>
 
 \<details>
-\<summary>\<b>03 · Snowflake & dbt\</b> — Data Warehousing & Transformations\</summary>
+\<summary>🧱 \<b>Databricks\</b> · 7 projects\</summary>
 
-### 06. Real-Time Rail & Weather Data Pipeline
-
-**Technologies:** Apache Kafka, Node.js, Snowflake, dbt, Airflow, Tableau.
-
-- Built Kafka topics for train movement and weather data.
-- Developed producer and consumer workflows.
-- Configured Snowflake for downstream data storage.
-- Explored orchestration and analytical transformation patterns.
-
-### 07. Swiggy Data Analytics Project
-
-**Technologies:** Snowflake, SQL.
-
-- Analyzed food delivery data using SQL.
-- Explored business metrics and analytical queries.
-- Worked with aggregations, filtering, and data analysis.
-
-### 08. dbt with Snowflake
-
-**Technologies:** dbt, Snowflake, SQL.
-
-- Created a dbt project connected to Snowflake.
-- Developed staging and transformation models.
-- Worked with model dependencies and dbt build execution.
-- Explored testing and structured SQL transformations.
+1. [Databricks Asset Bundles](https://github.com/harshitha-krao21/Databricks_Asset_Bundles)
+2. [Databricks Lakeflow Jobs](https://github.com/harshitha-krao21/Databricks_Lakeflow_Jobs)
+3. [Databricks SQL Warehouse](https://github.com/harshitha-krao21/Databricks_SQL_Warehouse)
+4. [Databricks Delta Lake](https://github.com/harshitha-krao21/Databricks_DeltaLake)
+5. [Databricks Declarative Pipelines](https://github.com/harshitha-krao21/Databricks_Declarative_Pipelines)
+6. [Databricks Unity Catalog](https://github.com/harshitha-krao21/Databricks_UnityCatalog)
+7. [Databricks Masterclass](https://github.com/harshitha-krao21/Databricks_Masterclass)
 
 \</details>
 
 \<details>
-\<summary>\<b>04 · Power BI & Business Intelligence\</b> — Dashboards & Analytics\</summary>
+\<summary>📊 \<b>Power BI & DAX\</b> · 4 projects\</summary>
 
-### 09. Healthcare Readmissions Dashboard
-
-**Technologies:** Power BI, DAX, Synapse Serverless SQL.
-
-- Built KPI cards for index stays, readmissions, readmission rate, and average length of stay.
-- Developed a dimensional reporting model.
-- Designed hospital and payer-level analysis.
-
-### 10. Field Operations Analytics
-
-**Technologies:** Power BI, DAX, Power Query, Azure Data Lake, Databricks.
-
-- Developed operational dashboards during a Data Analyst internship at Consumers Energy.
-- Worked with data transformation and reporting.
-- Integrated Power Apps with Power BI for operational workflows.
+1. [Power BI Healthcare Project Report](https://github.com/harshitha-krao21/PowerBI_Healthcare_Project_Report)
+2. [Power BI Bank Loan Report](https://github.com/harshitha-krao21/PowerBI_Bank_Loan_Report)
+3. [Power BI Hospital Emergency Room](https://github.com/harshitha-krao21/PowerBI_Hospital_Emergency_Room)
+4. [Power BI Spotify](https://github.com/harshitha-krao21/PowerBI_Spotify)
 
 \</details>
 
 \<details>
-\<summary>\<b>05 · SQL & Database Engineering\</b> — SQL Development\</summary>
+\<summary>⚡ \<b>PySpark & Apache Spark\</b> · 2 projects\</summary>
 
-### 11. Advanced SQL Analytics
+1. [PySpark Real-Time](https://github.com/harshitha-krao21/Pyspark_RealTime)
+2. [PySpark](https://github.com/harshitha-krao21/Pyspark)
 
-**Technologies:** SQL Server, T-SQL.
+\</details>
 
-- Practiced complex joins, CTEs, aggregations, and window functions.
-- Developed analytical queries.
-- Explored stored procedures and database optimization.
+\<details> \<summary>🔹 \<b>Azure Synapse Analytics\</b> · 2 projects\</summary>
 
-### 12. Dimensional Data Modeling
-
-**Technologies:** SQL Server, Azure Synapse, Snowflake.
-
-- Designed fact and dimension structures.
-- Worked with star schema concepts.
-- Explored incremental loading and Slowly Changing Dimensions.
+1. [Synapse Real-Time](https://github.com/harshitha-krao21/Synapse_RealTime)
+2. [Synapse](https://github.com/harshitha-krao21/Synapse)
 
 \</details>
 
 \<details>
-\<summary>\<b>06 · Python & Data Analytics\</b> — Data Processing\</summary>
+\<summary>💻 \<b>SQL Development\</b> · 1 project\</summary>
 
-### 13. Python Data Analysis
-
-**Technologies:** Python, Pandas, NumPy.
-
-- Data cleaning and preprocessing.
-- Exploratory data analysis.
-- Data transformation and analysis.
+1. [SQL](https://github.com/harshitha-krao21/SQL)
 
 \</details>
 
 \<details>
-\<summary>\<b>07 · Machine Learning & AI\</b> — Predictive Analytics\</summary>
+\<summary>🏗️ \<b>Data Warehousing\</b> · 1 project\</summary>
 
-### 14. Patient Risk Stratification
-
-**Technologies:** Python, PySpark, XGBoost, Random Forest.
-
-- Worked on healthcare analytics and patient risk stratification.
-- Explored predictive modeling approaches.
-- Applied machine learning concepts to healthcare datasets.
-
-### 15. RAG & LLM Learning Projects
-
-**Technologies:** Python, LLMs, RAG concepts.
-
-- Exploring retrieval-augmented generation.
-- Learning tokenization, embeddings, and retrieval workflows.
+1. [Data Warehousing](https://github.com/harshitha-krao21/Data-Warehousing)
 
 \</details>
 
-\<details>
-\<summary>\<b>08 · Power Platform & Automation\</b> — Low-Code Solutions\</summary>
+---
 
-### 16. Power Apps & Power BI Integration
+\<p align="center">
+&#x20; \<i>27 projects · 9 technology collections · Always learning and building.\</i>
+\</p>
 
-**Technologies:** Power Apps, Power BI, Power Automate.
-
-- Explored integrating applications with reporting solutions.
-- Worked on operational workflow and automation concepts.
-
-\</details>
 
 ---
 
