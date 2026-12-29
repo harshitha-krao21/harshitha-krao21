@@ -147,7 +147,7 @@ Browse my projects by technology. Click the arrow beside each category to explor
 ---
 
 <p align="center">
-<i>27 projects · 9 technology collections · Always learning and building.</i>
+<i>28 projects · 9 technology collections · Always learning and building.</i>
 </p>
 
 ## ✦ Let's Connect
