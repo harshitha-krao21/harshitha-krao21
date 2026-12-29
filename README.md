@@ -45,7 +45,7 @@ My interests include building reliable ETL/ELT pipelines, designing modern data 
 Browse my projects by technology. Click the arrow beside each category to explore the projects, descriptions, and technology stack.
 
 <details>
-<summary>🔷 <b>Azure & Cloud Data Engineering</b> · 3 projects</summary>
+<summary>🔷 <b>Azure & Cloud Data Engineering</b> · 4 projects</summary>
 
 | Project | What I explored | Technology stack |
 |---|---|---|
