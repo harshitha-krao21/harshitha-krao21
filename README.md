@@ -52,6 +52,7 @@ Browse my projects by technology. Click the arrow beside each category to explor
 | [Healthcare Readmissions Analytics Platform](https://github.com/harshitha-krao21/tdp_Healthcare-Readmissions-Analytics-Platform) | End-to-end healthcare data platform, Medallion Architecture, data quality and readmission analytics. | Azure · ADF · ADLS Gen2 · Databricks · PySpark · Synapse · Power BI |
 | [Trendytech Azure Project](https://github.com/harshitha-krao21/tdp_Trendytech-Azure-Project) | Azure cloud data engineering and pipeline development. | Azure · Data Engineering |
 | [Databricks End-to-End Data Engineering Project](https://github.com/harshitha-krao21/tdp_Databricks-End-to-End-Data-Engineering-project) | End-to-end data engineering and lakehouse workflows. | Azure · Databricks · PySpark |
+| [Health Insurance Analytics Platform on Azure](https://github.com/harshitha-krao21/tdp_Databricks-End-to-End-Data-Engineering-project)) | End-to-end healthcare data engineering and payer analytics platform. | Azure · ADF · Databricks · PySpark · Power BI |
 
 </details>
 
